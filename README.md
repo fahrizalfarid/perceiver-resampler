@@ -50,7 +50,6 @@ Bentuk tensor (menggunakan `batch_first=True`):
 - `hidden_states`: `[B, T, D]`
 - output: `[B, N_latent, D]`
 
-> Catatan: di kode ada `self.norm_ffn = LayerNorm(d_model)`, tetapi belum dipakai di `forward`.
 
 ## 2) `IndependentPerceiverResampler`
 

@@ -41,4 +41,4 @@ class PerceiverBlock(torch.nn.Module):
 
         # ffn
         latents = latents + self.ffn(latents)
-        return latents
+        return self.norm_ffn(latents)
